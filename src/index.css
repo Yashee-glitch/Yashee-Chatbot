@@ -1,0 +1,52 @@
+:root {
+  /* Design tokens from Figma */
+  --radius-sm: 4px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+  
+  --text-primary: #0f172a;
+  --color-secondary: #475569;
+  
+  --surface-page: #ffffff;
+  --surface-card: #fed7aa;
+  --surface-input: #ffffff;
+  
+  --border-default: #e2e8f0;
+  
+  --interactive-primary-default: #ea580c;
+  --icon-inverse: #ffffff;
+  
+  --body-lg-fontFamily: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  --body-lg-fontSize: 16px;
+  --body-lg-fontWeight: 400;
+  --body-lg-lineHeight: 24px;
+  --body-lg-letterSpacing: 0px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--body-lg-fontFamily);
+  font-size: var(--body-lg-fontSize);
+  font-weight: var(--body-lg-fontWeight);
+  line-height: var(--body-lg-lineHeight);
+  letter-spacing: var(--body-lg-letterSpacing);
+  color: var(--text-primary);
+  background-color: var(--surface-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Made with Bob */
